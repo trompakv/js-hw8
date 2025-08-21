@@ -23,8 +23,9 @@ const cardToRemove = "Карточка-3";
 const cardToInsert = "Карточка-6";
 const cardToUpdate = "Карточка-4";
 
-cards.splice(cards.indexOf(cardToRemove), 1);
+cards.pop(cards.indexOf(cardToRemove));
 cards.push(cardToInsert);
 cards[cards.indexOf(cardToUpdate)] = "Upd Карточка-4";
 
 console.log(cards);
+
