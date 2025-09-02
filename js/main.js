@@ -1,15 +1,13 @@
 const arrStr = ["java", "script", " ", "hello", " ", "world", "!"];
 let arrStrResult = "";
 
-for (str of arrStr) {
+for (let str of arrStr) {
     arrStrResult += str;
 }
 console.log(arrStrResult);
 
 let arrStrResult2 = arrStr.join("");
 console.log(arrStrResult2);
-
-// ---------------------------------------------------------------
 
 const cards = [
     "Карточка-1",
@@ -28,4 +26,3 @@ cards.push(cardToInsert);
 cards[cards.indexOf(cardToUpdate)] = "Upd Карточка-4";
 
 console.log(cards);
-
